@@ -1,0 +1,6 @@
+{
+  "name": "NovaBoost Optimizer",
+  "description": "High-performance gaming optimizer, system cleaner, and security dashboard for Android-style mobile management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Game Optimization", "System Cleaning", "Antivirus Scanning"]
+}
